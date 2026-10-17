@@ -123,19 +123,31 @@ const techStackIcons = [
 
 const expCards = [
     {
-        review: "At EVER, I work as a Full Stack Developer, developing scalable full-stack features and cross-platform mobile applications. I focus on building robust backend services, optimizing database performance, and creating intuitive user interfaces while collaborating in an Agile environment.",
+        review: "At EVER, I work as an AI Software Engineer, building agentic AI workflows and backend services for a healthcare platform. I focus on turning unstructured health data into reliable, privacy-conscious AI features and on keeping production releases dependable.",
         imgPath: "",
         logoPath: "/images/EVER.jpg",
-        title: "Full Stack Developer",
-        date: "September 2025 - Present",
+        title: "AI Software Engineer",
+        date: "September 2026 - Present · Full-time",
         responsibilities: [
-            "Built scalable full-stack features using Next.js, Node.js, React, and TypeScript, following clean architecture and best coding practices.",
-            "Implemented and optimized backend services and RESTful APIs, reducing response times and improving system reliability and scalability.",
-            "Working on AI-based product features using Python, spanning backend services, data pipelines, and intelligent automation.",
-            "Designed and maintained PostgreSQL databases using Prisma ORM for efficient data modeling and query optimization.",
-            "Managed production deployments via GitHub Actions CI/CD pipelines and handled database migrations securely using AWS SSH tunneling.",
-            "Delivered a cross-platform mobile application using React Native for iOS and Android, expanding platform accessibility to mobile users.",
-            "Collaborated with cross-functional teams in an Agile environment, contributing to sprint planning, code reviews, and CI/CD processes.",
+            "Design and build agentic AI workflows and backend services with Python, FastAPI and the OpenAI Agents SDK, including retrieval-augmented generation with tool calling.",
+            "Extend EVER Precision with agentic workflows that generate personalized analysis reports automatically.",
+            "Develop document-processing pipelines that use OCR and LLM-based extraction to turn unstructured health documents into structured, validated data.",
+            "Implement privacy protections across AI pipelines, including PII scrubbing, so sensitive health data is anonymized before LLM processing.",
+            "Own deployments and reliability on AWS (ECS Fargate, RDS, S3) with Docker, Terraform and GitHub Actions, shipping production releases twice weekly.",
+        ],
+    },
+    {
+        review: "I joined EVER as a part-time Software Developer, building full-stack web and mobile features for a patient-facing healthcare platform and taking larger features from idea to production.",
+        imgPath: "",
+        logoPath: "/images/EVER.jpg",
+        title: "Software Developer",
+        date: "September 2025 - August 2026 · Part-time",
+        responsibilities: [
+            "Built EVER Precision end to end, a personalized health-analysis feature spanning the web platform, API and AI services, from product recommendations and membership management to results and practitioner workflows, and shipped it to production.",
+            "Developed full-stack features for a patient-facing healthcare platform with Next.js, React, TypeScript, Node.js, Prisma and PostgreSQL, covering onboarding, user engagement, chat and practitioner workflows.",
+            "Built and shipped features for the React Native (Expo) mobile app on iOS and Android, including onboarding, localization and error monitoring.",
+            "Implemented subscription billing and pricing plans with Stripe, and integrated Shopify and HubSpot for commerce and CRM.",
+            "Built a product evaluation and scoring engine that rates healthcare products using automated evidence extraction.",
         ],
     },
     {
