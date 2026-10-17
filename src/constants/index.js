@@ -127,7 +127,7 @@ const expCards = [
         imgPath: "",
         logoPath: "/images/EVER.jpg",
         title: "AI Software Engineer",
-        date: "September 2026 - Present · Full-time",
+        date: "September 2026 - Present",
         responsibilities: [
             "Design and build agentic AI workflows and backend services with Python, FastAPI and the OpenAI Agents SDK, including retrieval-augmented generation with tool calling.",
             "Extend EVER Precision with agentic workflows that generate personalized analysis reports automatically.",
@@ -137,11 +137,11 @@ const expCards = [
         ],
     },
     {
-        review: "I joined EVER as a part-time Software Developer, building full-stack web and mobile features for a patient-facing healthcare platform and taking larger features from idea to production.",
+        review: "I joined EVER as a Software Developer, building full-stack web and mobile features for a patient-facing healthcare platform and taking larger features from idea to production.",
         imgPath: "",
         logoPath: "/images/EVER.jpg",
         title: "Software Developer",
-        date: "September 2025 - August 2026 · Part-time",
+        date: "September 2025 - August 2026",
         responsibilities: [
             "Built EVER Precision end to end, a personalized health-analysis feature spanning the web platform, API and AI services, from product recommendations and membership management to results and practitioner workflows, and shipped it to production.",
             "Developed full-stack features for a patient-facing healthcare platform with Next.js, React, TypeScript, Node.js, Prisma and PostgreSQL, covering onboarding, user engagement, chat and practitioner workflows.",
